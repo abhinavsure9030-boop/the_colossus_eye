@@ -1,0 +1,6 @@
+godot-cpp/
+game/addons/*/bin/
+*.o
+*.obj
+*.dll
+*.so
