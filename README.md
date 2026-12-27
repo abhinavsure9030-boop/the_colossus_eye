@@ -1,2 +1,2 @@
-# Colossus_the_eye
+# the_colossus_eye
 Phase 1
