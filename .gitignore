@@ -4,3 +4,6 @@ game/addons/*/bin/
 *.obj
 *.dll
 *.so
+
+.sconsign.dblite
+game/.godot/

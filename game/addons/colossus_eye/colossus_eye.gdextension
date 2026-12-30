@@ -1,0 +1,5 @@
+[configuration]
+entry_symbol = "colossus_library_init"
+compatibility_minimum = "4.8"
+[libraries]
+windows.debug.x86_64 = "res://addons/colossus_eye/bin/libcolossus.windows.template_debug.x86_64.dll"
