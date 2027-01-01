@@ -4,7 +4,7 @@
 #include <godot_cpp/core/defs.hpp>
 #include <godot_cpp/godot.hpp>
 #include "player_controller.h"
-
+#include "doll_entity.h"
 using namespace godot;
 
 void initialize_colossus_module(ModuleInitializationLevel p_level) {
@@ -12,6 +12,7 @@ void initialize_colossus_module(ModuleInitializationLevel p_level) {
         return;
     }
 	GDREGISTER_CLASS(PlayerController);
+	GDREGISTER_CLASS(DollEntity);
 }
 
 void uninitialize_colossus_module(ModuleInitializationLevel p_level) {
